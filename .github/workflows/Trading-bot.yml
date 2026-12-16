@@ -1,0 +1,28 @@
+name: AI Investor Trading Desk
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run trading research
+        run: python bot.py
+
+      - name: Save reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: trading-reports
+          path: reports/
