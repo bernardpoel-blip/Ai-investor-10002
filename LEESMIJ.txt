@@ -1,0 +1,6 @@
+AI INVESTOR 1000 V2.0
+Pak alle bestanden uit in dezelfde map en open index.html in een moderne browser. Klik Start. Internet nodig. Bij browser/CORS-problemen: start in deze map python -m http.server 8000 en open http://localhost:8000 (dit lost externe CORS niet gegarandeerd op).
+V2 begint met EUR 25 en gebruikt eigen lokale opslag, zodat V1 niet wordt overschreven. Export JSON is een leesbare momentopname, geen importfunctie.
+De scanner werkt alleen zolang de pagina actief is; achtergrondtabbladen kunnen vertragen. Geen echte orders, geen API-sleutels. Geen gegarandeerd rendement. Kostenmodel 0,5% per zijde inclusief geschatte spread; geen Kraken-tariefclaim. Stops worden alleen bij scans beoordeeld. Bij ontbrekende koersen worden oude waarderingen gebruikt.
+Strategieselectie is regelgebaseerd, geen getraind AI-model. Backtest gebruikt vorige afgesloten candle voor signalen en volgende opening voor uitvoering, beoordeelt stops op openingen en gebruikt beperkte historie. Geen intrabar-simulatie of onafhankelijke validatie. Volume-alarmen identificeren geen individuele whales. Nieuws is een externe link met handmatig sentimentfilter. Automatische nieuwsverwerking, echte AI en 24/7 backend zijn niet inbegrepen.
+JavaScript syntaxis gecontroleerd; live Kraken-verbinding en browsergedrag niet getest in deze omgeving.
