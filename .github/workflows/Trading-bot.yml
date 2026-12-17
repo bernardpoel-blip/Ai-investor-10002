@@ -18,6 +18,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Test historical simulation and report
+        run: python -m unittest -v test_bot
+
       - name: Run trading research
         run: python bot.py
 
