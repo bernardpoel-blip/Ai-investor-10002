@@ -1,0 +1,19 @@
+test_api_timeout (test_safety.Safety.test_api_timeout) ... ok
+test_candle_validation (test_safety.Safety.test_candle_validation) ... ok
+test_daily_and_permanent_drawdown (test_safety.Safety.test_daily_and_permanent_drawdown) ... ok
+test_duplicate_order (test_safety.Safety.test_duplicate_order) ... ok
+test_failure_rollback (test_safety.Safety.test_failure_rollback) ... ok
+test_flash_crash_gap_stop (test_safety.Safety.test_flash_crash_gap_stop) ... ok
+test_missed_stop (test_safety.Safety.test_missed_stop) ... ok
+test_no_live_or_gate_override (test_safety.Safety.test_no_live_or_gate_override) ... ok
+test_no_permission (test_safety.Safety.test_no_permission) ... ok
+test_partial_fill (test_safety.Safety.test_partial_fill) ... ok
+test_restart_atomic_ledger (test_safety.Safety.test_restart_atomic_ledger) ... ok
+test_risk_size_includes_costs (test_safety.Safety.test_risk_size_includes_costs) ... ok
+test_stale_price (test_safety.Safety.test_stale_price) ... ok
+test_timezone_dst (test_safety.Safety.test_timezone_dst) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.011s
+
+OK

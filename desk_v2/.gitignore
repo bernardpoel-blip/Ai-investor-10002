@@ -1,0 +1,6 @@
+private/
+__pycache__/
+*.pyc
+.env
+reports/improvements.md
+reports/validation.local.json
