@@ -35,3 +35,15 @@ Op een computer met Python 3.11+ kan een beheerder op de CLI vanuit deze map "py
 | Databronnen en regelgeving ontbreken | Alleen gelicentieerde, toegankelijke gegevens en paper-accounts; geen geoblock-omzeiling. |
 | Server- of procesuitval | Permanente host, supervisie, backups en hersteltest; geen live toegang. |
 | LLM beïnvloed door marktnieuws | Onbetrouwbare data nooit uitvoeren, read-only AI-reviews; deterministische Shield blokkeert. |
+
+## Scout: dynamische marktinventaris (research-only)
+
+Run vanaf `desk_v2/`:
+
+```bash
+python3 market_inventory.py --out private/market-inventory.json
+```
+
+Ontdekt alle records uit Kraken Spot AssetPairs (`aclass_base=currency`), inclusief niet-online, niet-EUR en onvolledige markten. Het rapport bevat bron/tijd, status, pair-ID/alias, quotevaluta, minimale orderwaarde en precisie, en een reden per record. Bekende fiat/fiat-paren worden gelabeld; dit is geen volledige crypto-classificatie en geen bewijs van account- of regiotoegang. EUR-paren met complete metadata krijgen alleen researchprioriteit; andere quotes vereisen EUR-conversie. **Alle records hebben execution_eligible=false.** De inventory verandert geen strategie, risico, paperledger, vaste OHLC-scan of Lab-gate. Bij API-fout stopt de opdracht met een niet-nul exitcode en blijft het vorige snapshot intact; gebruik oude metadata nooit voor orderkwalificatie. Volgende stap: gefilterde, rate-limited candle-scanning en verificatie van liquiditeit/fees, EUR-conversie en crypto-classificatie.
+
+Bron: https://docs.kraken.com/api-reference/market-data/get-tradable-asset-pairs
