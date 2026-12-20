@@ -1,0 +1,127 @@
+{
+  "created_at": "2026-12-20T10:59:14.887893+00:00",
+  "history_days": 720,
+  "sources": {
+    "XBTEUR": {
+      "source": "https://api.kraken.com/0/public/OHLC?pair=XBTEUR&interval=1440",
+      "first": "2024-12-30T00:00:00+00:00",
+      "last": "2026-12-19T00:00:00+00:00",
+      "normalized_bars_sha256": "22d78cc99e85bd47b0cacdd4fa128bcae1c11982da546d05c13fe17c14859aa4"
+    },
+    "ETHEUR": {
+      "source": "https://api.kraken.com/0/public/OHLC?pair=ETHEUR&interval=1440",
+      "first": "2024-12-30T00:00:00+00:00",
+      "last": "2026-12-19T00:00:00+00:00",
+      "normalized_bars_sha256": "396ef790c914d05109ea4cfd9c3c259f5ca1e46d5c2b3f818178ff704da5be08"
+    },
+    "SOLEUR": {
+      "source": "https://api.kraken.com/0/public/OHLC?pair=SOLEUR&interval=1440",
+      "first": "2024-12-30T00:00:00+00:00",
+      "last": "2026-12-19T00:00:00+00:00",
+      "normalized_bars_sha256": "994105e0a78d8af1ad9043a6856bfdb1a9db0ffdc4c9e93d543decbc1e6f9b7e"
+    },
+    "DOGEEUR": {
+      "source": "https://api.kraken.com/0/public/OHLC?pair=DOGEEUR&interval=1440",
+      "first": "2024-12-30T00:00:00+00:00",
+      "last": "2026-12-19T00:00:00+00:00",
+      "normalized_bars_sha256": "47f5a7711d45eb79b2a7301d7cc13ca78d09d635922ad8f230f8470f30cda484"
+    }
+  },
+  "periods": [
+    {
+      "return_pct": -0.9328,
+      "drawdown_pct": 0.9991,
+      "benchmark_pct": -12.4957,
+      "benchmark_dd_pct": 35.1158,
+      "trades": 4,
+      "max_drawdown_halt": false,
+      "train_start": "2025-02-08T00:00:00+00:00",
+      "test_start": "2025-08-07T00:00:00+00:00",
+      "test_end": "2025-11-05T00:00:00+00:00",
+      "variants": {
+        "XBTEUR": 1.25,
+        "ETHEUR": 1.25,
+        "SOLEUR": 1.25,
+        "DOGEEUR": 1.25
+      },
+      "passed": false
+    },
+    {
+      "return_pct": 0.0,
+      "drawdown_pct": 0,
+      "benchmark_pct": -32.0129,
+      "benchmark_dd_pct": 40.9731,
+      "trades": 0,
+      "max_drawdown_halt": false,
+      "train_start": "2025-05-09T00:00:00+00:00",
+      "test_start": "2025-11-05T00:00:00+00:00",
+      "test_end": "2026-02-03T00:00:00+00:00",
+      "variants": {
+        "XBTEUR": 2.0,
+        "ETHEUR": 2.0,
+        "SOLEUR": 1.25,
+        "DOGEEUR": 1.25
+      },
+      "passed": false
+    },
+    {
+      "return_pct": -0.4334,
+      "drawdown_pct": 1.1965,
+      "benchmark_pct": -5.699,
+      "benchmark_dd_pct": 28.0907,
+      "trades": 3,
+      "max_drawdown_halt": false,
+      "train_start": "2025-08-07T00:00:00+00:00",
+      "test_start": "2026-02-03T00:00:00+00:00",
+      "test_end": "2026-05-04T00:00:00+00:00",
+      "variants": {
+        "XBTEUR": 2.0,
+        "ETHEUR": 2.0,
+        "SOLEUR": 1.25,
+        "DOGEEUR": 1.25
+      },
+      "passed": false
+    },
+    {
+      "return_pct": -1.4925,
+      "drawdown_pct": 1.4925,
+      "benchmark_pct": -22.3281,
+      "benchmark_dd_pct": 31.6954,
+      "trades": 3,
+      "max_drawdown_halt": false,
+      "train_start": "2025-11-05T00:00:00+00:00",
+      "test_start": "2026-05-04T00:00:00+00:00",
+      "test_end": "2026-08-02T00:00:00+00:00",
+      "variants": {
+        "XBTEUR": 2.0,
+        "ETHEUR": 2.0,
+        "SOLEUR": 1.25,
+        "DOGEEUR": 2.0
+      },
+      "passed": false
+    },
+    {
+      "return_pct": 0.2469,
+      "drawdown_pct": 1.9874,
+      "benchmark_pct": 24.543,
+      "benchmark_dd_pct": 20.0246,
+      "trades": 8,
+      "max_drawdown_halt": false,
+      "train_start": "2026-02-03T00:00:00+00:00",
+      "test_start": "2026-08-02T00:00:00+00:00",
+      "test_end": "2026-10-31T00:00:00+00:00",
+      "variants": {
+        "XBTEUR": 2.0,
+        "ETHEUR": 1.25,
+        "SOLEUR": 2.0,
+        "DOGEEUR": 2.0
+      },
+      "passed": false
+    }
+  ],
+  "benchmark": "equal-weight buy-and-hold 4 Kraken EUR spot pairs, reset each test period",
+  "estimated_cost_per_side": 0.004,
+  "estimated_slippage_per_side": 0.002,
+  "qualified": false,
+  "reason": "less than 4 years; only Kraken spot, not multi-venue; daily rather than candidate 60m; no verified cost/orderbook review"
+}

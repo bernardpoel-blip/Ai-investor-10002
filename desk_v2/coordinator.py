@@ -83,7 +83,7 @@ Lab: execution gate CLOSED. No live orders exist.
 ## Shield blocks
 {b}
 ## Improvements — proposals only
-- Complete multi-year synchronized portfolio dataset and verify fees/liquidity; test result: NOT RUN.
+- Extend the tested synchronized Kraken basket to four-plus years and other enabled venues; full test NOT RUN; verify actual fees/liquidity.
 - Resolve feed errors without inventing fills; status: requires independent data feed check.
 - Check every recorded simulated exit and order approval in SQLite; this review has {kinds['PAPER_EXIT']} exits and {kinds['APPROVAL_ATTEMPT']} approval attempts.
 No strategy changed. Decision requested: approve only collection/validation of missing data, not a trade.

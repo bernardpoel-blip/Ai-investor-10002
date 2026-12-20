@@ -1,6 +1,6 @@
 # AI Investor 10002
 
-**Nieuwe Trading Desk V2**: [START HERE](desk_v2/README.md) · [echte backtest](desk_v2/reports/validation.md) · [stress-test](desk_v2/reports/stress-test.md). De Lab-gate is dicht, geen live orders en geen permanente server actief.
+**Nieuwe Trading Desk V2**: [START HERE](desk_v2/README.md) · [gezamenlijke Kraken-portefeuilletest](desk_v2/reports/portfolio-validation.md) · [individuele backtest](desk_v2/reports/validation.md) · [stress-test](desk_v2/reports/stress-test.md). De Lab-gate is dicht, geen live orders en geen permanente server actief.
 
 ## Legacy prototype (behouden)
 # AI Investor 10002 — research prototype
